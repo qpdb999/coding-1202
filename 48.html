@@ -1,0 +1,127 @@
+
+<!--
+
+    오늘 배운 내용
+
+이번에는 HTML 문서의 정보를 설정하는 메타데이터에 대해 배웠다.
+
+meta 태그는 웹페이지의 문자 인코딩이나 화면 크기 등을 설정하고,
+title 태그는 브라우저 탭에 표시되는 페이지 제목을 지정한다.
+
+또한 link 태그를 사용하면 외부 CSS 파일을 HTML 문서와 연결할 수 있다는 것을 알게 되었다.
+
+    정의
+
+1) meta
+HTML 문서에 대한 추가 정보를 설정하는 태그이다.
+
+2) title
+브라우저 탭에 표시되는 웹페이지의 제목을 지정하는 태그이다.
+
+3) charset
+HTML 문서에서 사용하는 문자 인코딩을 지정하는 속성이다.
+
+4) viewport
+웹페이지가 화면 크기에 맞게 표시되도록 설정하는 정보이다.
+
+5) description
+웹페이지의 내용을 간단하게 설명하는 메타데이터이다.
+
+6) link
+외부 파일을 HTML 문서와 연결하는 태그이다.
+주로 CSS 파일이나 웹사이트 아이콘을 연결할 때 사용한다.
+
+    사용 방법
+
+1) 문자 인코딩 설정
+
+<meta charset="UTF-8">
+
+2) 웹페이지 제목 설정
+
+<title>나의 웹페이지</title>
+
+3) 화면 크기 설정
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+4) 웹페이지 설명 작성
+
+<meta name="description" content="HTML 학습을 위한 웹페이지입니다.">
+
+5) CSS 파일 연결
+
+<link rel="stylesheet" href="style.css">
+
+    코드 분석
+
+파일 구조 예시
+
+project
+ ├── index.html
+ └── style.css
+
+HTML 코드
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="HTML을 공부하며 만든 웹페이지입니다.">
+
+    <title>나의 첫 번째 웹페이지</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>HTML 학습 페이지</h1>
+    <p>메타데이터를 공부하고 있습니다.</p>
+
+</body>
+</html>
+
+코드 실행 과정
+
+1) charset을 사용해 한글이 정상적으로 표시되도록 UTF-8을 설정한다.
+2) viewport를 사용해 다양한 화면 크기에 맞게 페이지가 표시되도록 설정한다.
+3) description에 웹페이지의 간단한 설명을 작성한다.
+4) title에 브라우저 탭에 표시할 제목을 작성한다.
+5) link를 사용해 외부 CSS 파일을 연결한다.
+
+    복습하면서 알게 된 점
+
+이번에는 HTML 문서의 기본 정보를 설정하는 방법을 배웠다.
+
+특히 meta 태그는 웹페이지에 직접 표시되는 내용이 아니라
+문서의 설정이나 정보를 제공한다는 점을 알게 되었다.
+
+또한 viewport를 설정하면 모바일 환경에서도
+웹페이지가 화면 크기에 맞게 표시되는 데 도움이 된다는 것을 이해했다.
+
+📌 AI 활용 복습 문제
+
+Q1. meta 태그는 어떤 역할을 하는가?
+
+A1. HTML 문서의 문자 인코딩, 화면 설정, 설명 등의 정보를 제공한다.
+
+Q2. charset="UTF-8"은 어떤 역할을 하는가?
+
+A2. HTML 문서의 문자 인코딩을 UTF-8로 설정해 한글과 다양한 문자가 정상적으로 표시되도록 한다.
+
+Q3. title 태그는 어디에 표시되는가?
+
+A3. 주로 브라우저 탭에 웹페이지의 제목으로 표시된다.
+
+Q4. viewport 설정은 왜 필요한가?
+
+A4. 다양한 기기의 화면 크기에 맞게 웹페이지가 표시되도록 돕기 위해 사용한다.
+
+Q5. link 태그는 어떤 역할을 하는가?
+
+A5. CSS 파일이나 웹사이트 아이콘과 같은 외부 파일을 HTML 문서에 연결한다.
